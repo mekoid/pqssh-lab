@@ -1,0 +1,63 @@
+Server listening on 172.30.13.20 port 22.
+Accepted password for mahasiswa from 172.30.13.10 port 50767 ssh2
+Received disconnect from 172.30.13.10 port 50767:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 50767
+Accepted password for mahasiswa from 172.30.13.10 port 38671 ssh2
+Received disconnect from 172.30.13.10 port 38671:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 38671
+Accepted password for mahasiswa from 172.30.13.10 port 39177 ssh2
+Received disconnect from 172.30.13.10 port 39177:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 39177
+Accepted password for mahasiswa from 172.30.13.10 port 56271 ssh2
+Received disconnect from 172.30.13.10 port 56271:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 56271
+Accepted password for mahasiswa from 172.30.13.10 port 39357 ssh2
+Received disconnect from 172.30.13.10 port 39357:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 39357
+Accepted password for mahasiswa from 172.30.13.10 port 43857 ssh2
+Received disconnect from 172.30.13.10 port 43857:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 43857
+Accepted password for mahasiswa from 172.30.13.10 port 48683 ssh2
+Received disconnect from 172.30.13.10 port 48683:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 48683
+Accepted password for mahasiswa from 172.30.13.10 port 47817 ssh2
+Received disconnect from 172.30.13.10 port 47817:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 47817
+Accepted password for mahasiswa from 172.30.13.10 port 40923 ssh2
+Received disconnect from 172.30.13.10 port 40923:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 40923
+Accepted password for mahasiswa from 172.30.13.10 port 45015 ssh2
+Received disconnect from 172.30.13.10 port 45015:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 45015
+Accepted password for mahasiswa from 172.30.13.10 port 33481 ssh2
+Received disconnect from 172.30.13.10 port 33481:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 33481
+Accepted password for mahasiswa from 172.30.13.10 port 53629 ssh2
+Received disconnect from 172.30.13.10 port 53629:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 53629
+Accepted password for mahasiswa from 172.30.13.10 port 60375 ssh2
+Received disconnect from 172.30.13.10 port 60375:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 60375
+Accepted password for mahasiswa from 172.30.13.10 port 33569 ssh2
+Received disconnect from 172.30.13.10 port 33569:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 33569
+Accepted password for mahasiswa from 172.30.13.10 port 58465 ssh2
+Received disconnect from 172.30.13.10 port 58465:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 58465
+Accepted password for mahasiswa from 172.30.13.10 port 44687 ssh2
+Received disconnect from 172.30.13.10 port 44687:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 44687
+Accepted password for mahasiswa from 172.30.13.10 port 33341 ssh2
+Received disconnect from 172.30.13.10 port 33341:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 33341
+Accepted password for mahasiswa from 172.30.13.10 port 36529 ssh2
+Received disconnect from 172.30.13.10 port 36529:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 36529
+Received SIGHUP; restarting.
+Server listening on 172.30.13.20 port 22.
+Unable to negotiate with 172.30.13.10 port 42349: no matching key exchange method found. Their offer: curve25519-sha256,ext-info-c,kex-strict-c-v00@openssh.com [preauth]
+Unable to negotiate with 172.30.13.10 port 52487: no matching key exchange method found. Their offer: sntrup761x25519-sha512,ext-info-c,kex-strict-c-v00@openssh.com [preauth]
+Accepted password for mahasiswa from 172.30.13.10 port 36927 ssh2
+Received disconnect from 172.30.13.10 port 36927:11: disconnected by user
+Disconnected from user mahasiswa 172.30.13.10 port 36927
+Received signal 15; terminating.

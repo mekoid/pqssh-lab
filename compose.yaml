@@ -1,0 +1,25 @@
+services:
+  ssh-server:
+    image: pqssh:lab
+    pull_policy: never
+    container_name: ssh-server
+    command: ["sleep", "infinity"]
+    networks:
+      pqssh-net:
+        ipv4_address: 172.30.13.20
+  ssh-client:
+    image: pqssh:lab
+    pull_policy: never
+    container_name: ssh-client
+    command: ["sleep", "infinity"]
+    networks:
+      pqssh-net:
+        ipv4_address: 172.30.13.10
+
+networks:
+  pqssh-net:
+    name: pqssh-net
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.13.0/24

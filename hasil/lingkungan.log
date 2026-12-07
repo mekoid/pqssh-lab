@@ -1,0 +1,35 @@
+2026-12-06T22:37:45+00:00
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.8
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+mode=loopback
+client=172.30.13.10
+server=172.30.13.20
+interface=lo
+lo               UNKNOWN        127.0.0.1/8 172.30.13.20/24 172.30.13.10/24 
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                      
+LISTEN 0      128     172.30.13.20:22        0.0.0.0:*    users:(("sshd",pid=29,fd=7))
+256 SHA256:Qd3qT06QVaoWD0j6Irz88Q398qiceY6S4DBPG+1D/8U root@c1fd60d7d7c4 (ED25519)
+PING 172.30.13.20 (172.30.13.20) from 172.30.13.10 : 56(84) bytes of data.
+64 bytes from 172.30.13.20: icmp_seq=1 ttl=64 time=0.030 ms
+64 bytes from 172.30.13.20: icmp_seq=2 ttl=64 time=0.041 ms
+64 bytes from 172.30.13.20: icmp_seq=3 ttl=64 time=0.049 ms
+64 bytes from 172.30.13.20: icmp_seq=4 ttl=64 time=0.060 ms
+
+--- 172.30.13.20 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3066ms
+rtt min/avg/max/mdev = 0.030/0.045/0.060/0.011 ms
+OpenSSH_10.0p2 Debian-7+deb13u4, OpenSSL 3.5.9 29 Sep 2026
+curve25519-sha256
+curve25519-sha256@libssh.org
+sntrup761x25519-sha512
+sntrup761x25519-sha512@openssh.com
+mlkem768x25519-sha256
+kexalgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521
